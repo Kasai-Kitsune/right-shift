@@ -1,0 +1,27 @@
+name: Import alpha build
+
+on:
+  push:
+    paths:
+      - .github/workflows/import.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch export archive
+        run: curl -fsSL "https://crosscut-ja2fxs.freebuff.site/right-shift-alpha.zip" -o "$RUNNER_TEMP/export.zip"
+      - name: Unpack into repository
+        run: unzip -q -o "$RUNNER_TEMP/export.zip" -d .
+      - name: Commit files
+        run: |
+          rm -f .github/workflows/import.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import Right-Shift alpha build"
+          git push
