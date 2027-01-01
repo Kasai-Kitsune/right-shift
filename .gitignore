@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.env*
+.dev.vars*
+preview.local.jsonc
+shots/
+
+scripts/*.local.mjs
+sites-preview.local.json
+/freebuff-sites-build/
