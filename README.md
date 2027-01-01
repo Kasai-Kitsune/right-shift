@@ -31,7 +31,7 @@ A free browser deathmatch. You fight five bots in a small desert quarry. The fir
 
 ## Credits
 
-Models and textures are CC0. See [CREDITS.md](CREDITS.md) for the authors and sources. The loading screen shows the Poly Haven credit.
+Models and textures are CC0. See [CREDITS.md](CREDITS.md) for the authors and sources. The loading screen shows the Poly Haven credit. Meshes are from Google's GNM human tool, it only exports un-rigged meshes so the rigging is by me.
 
 ## Status
 
